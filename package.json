@@ -1,0 +1,23 @@
+{
+  "name": "wallet_creator",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/sinbumu/wallet_creator#readme",
+  "bugs": {
+    "url": "https://github.com/sinbumu/wallet_creator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sinbumu/wallet_creator.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "createWallet.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0"
+  }
+}
